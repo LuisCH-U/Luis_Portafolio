@@ -154,14 +154,14 @@ function main(){
     {
       title:'Portal Académico - EVA',
       description : 'Plataforma educativa empresarial migrada de .NET Core 3.1 a .NET 8, desarrollando APIs REST e integraciones modernas con Vue.js bajo principios SOLID y metodologías ágiles.',
-      tech : ['.NET 8', 'Vue.js', 'Tailwind CSS', 'TypeScript', 'Azure DevOps', 'Docker', 'Functions', 'Pipelines', 'JWT', 'SOLID', 'SCRUM'],
+      tech : ['.NET 8', 'Vue.js', 'Tailwind CSS', 'TypeScript', 'Azure DevOps', 'Docker', 'Functions', 'Pipelines', 'JWT', 'SOLID', 'SCRUM', 'Dapper', 'Arquitectura Monolitica'],
       route : ''
     },
     {
       title: 'ERP Empresarial',
       description:
         'Sistema ERP corporativo desarrollado con ASP.NET MVC y SQL Server para la gestión de finanzas, almacén, planillas, contabilidad y ventas.',
-      tech: ['ASP.NET MVC', 'SQL Server', 'JWT', 'Bootstrap', 'Git'],
+      tech: ['ASP.NET MVC', 'SQL Server', 'JWT', 'Bootstrap', 'Git', 'Entity'],
       route : ''
     },
     {
