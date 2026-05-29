@@ -154,14 +154,14 @@ function main(){
     {
       title:'Portal Académico - EVA',
       description : 'Plataforma educativa empresarial migrada de .NET Core 3.1 a .NET 8, desarrollando APIs REST e integraciones modernas con Vue.js bajo principios SOLID y metodologías ágiles.',
-      tech : ['.NET 8', 'Vue.js', 'Tailwind CSS', 'TypeScript', 'Azure DevOps', 'Docker', 'Functions', 'Pipelines', 'JWT', 'SOLID', 'SCRUM', 'Dapper', 'Arquitectura Monolitica'],
+      tech : ['.NET 8', 'Vue.js', 'Tailwind CSS', 'TypeScript', 'Azure DevOps', 'Docker', 'Functions', 'Pipelines', 'JWT', 'SOLID', 'SCRUM', 'Dapper', 'Arquitectura Monolitica', 'DDD'],
       route : ''
     },
     {
       title: 'ERP Empresarial',
       description:
         'Sistema ERP corporativo desarrollado con ASP.NET MVC y SQL Server para la gestión de finanzas, almacén, planillas, contabilidad y ventas.',
-      tech: ['ASP.NET MVC', 'SQL Server', 'JWT', 'Bootstrap', 'Git', 'Entity'],
+      tech: ['ASP.NET Framework MVC', 'SQL Server', 'JWT', 'Bootstrap', 'HTML', 'CSS', 'JS', 'Git', 'Entity Framework', 'Dapper'],
       route : ''
     },
     {
@@ -217,7 +217,7 @@ function main(){
     {
       title:'Marcado de Asistencia',
       description : 'Aplicación Mobile de Marcado de Asistecnia de manera autoamtica para Android con dias y horario programable',
-      tech : ['Android', 'Kotlin', 'Intellij IDE', 'Firebase', 'Google Cloud'],
+      tech : ['Android', 'Kotlin', 'Intellij IDE', 'Firebase', 'Google Cloud', 'Java'],
       route : 'https://github.com/LuisCH-U/Asistencia_Automatica'
     },
     {
